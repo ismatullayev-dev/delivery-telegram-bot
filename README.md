@@ -1,17 +1,26 @@
-# Delivery Bot — v2.0
-Portfolio project based on Ismatullayev Kamronbek's original idea.
+# Yetkazib berish boti — V2.0
 
-## Features
-Catalog, validated cart, atomic demo checkout, order history and per-user SQLite records. No real payments. Commands: /catalog, /add burger 2, /cart, /checkout, /orders.
+Ismatullayev Kamronbekning dastlabki loyiha g‘oyasi asosida qayta tiklangan amaliy loyiha.
 
-## Architecture
-bot_v2.py, catalog.py, config.py, handlers.py, service.py, storage.py, telegram_client.py, test_v2.py. Configuration, transport, command handlers, business logic and tests are separated. The original demo entry point is retained.
+## Imkoniyatlar
+Mahsulotlar katalogi, savat, buyurtmani tasdiqlash, tarixi va har bir foydalanuvchi uchun SQLite bazasi. Haqiqiy to‘lov yo‘q.
 
-## Setup
+Buyruqlar: /catalog, /add burger 2, /cart, /checkout, /orders.
+
+## Fayllar tuzilishi
+bot_v2.py, catalog.py, config.py, handlers.py, service.py, storage.py, telegram_client.py, test_v2.py.
+
+Sozlamalar, ulanish, buyruqlar, asosiy mantiq va testlar alohida fayllarda. Avvalgi dastur saqlangan.
+
+## Ishga tushirish
 Python 3.10+.
-Install dependencies: `pip install -r requirements.txt`.
-Set the BOT_TOKEN environment variable using a token from BotFather. Never commit credentials.
-Run `python bot_v2.py`.
-Run offline tests: `python -m unittest discover -v`.
+```bash
+pip install -r requirements.txt
+```
+BotFather bergan tokenni BOT_TOKEN muhit o‘zgaruvchisida sozlang. Tokenni GitHub’ga yuklamang.
+```bash
+python bot_v2.py
+python -m unittest discover -v
+```
 
-This is a demo; live Telegram connectivity requires a token and network access.
+Ishlaydigan Telegram bot uchun token va internet kerak.
